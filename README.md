@@ -2,6 +2,10 @@
 
 # Laravel Rust Webflow
 
+[![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-rust-webflow?style=flat-square)](https://github.com/jeffersongoncalves/laravel-rust-webflow/releases)
+[![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-rust-webflow/tests.yml?branch=main&label=tests&style=flat-square)](https://github.com/jeffersongoncalves/laravel-rust-webflow/actions/workflows/tests.yml)
+[![License](https://img.shields.io/github/license/jeffersongoncalves/laravel-rust-webflow?style=flat-square)](LICENSE.md)
+
 [Webflow](https://webflow.com/) Data API v2 client for [Laravel for Rust](https://laravel.com/rust): sites and publishing, CMS collections and items, forms and submissions.
 
 Rust port of [jeffersongoncalves/laravel-webflow](https://github.com/jeffersongoncalves/laravel-webflow). Failures are `Err` with the same `Webflow API error (HTTP <status>): <detail>` message.
