@@ -16,7 +16,7 @@ Rust port of [jeffersongoncalves/laravel-webflow](https://github.com/jeffersongo
 
 ```toml
 [dependencies]
-laravel-rust-webflow = "0.1"
+jeffersongoncalves-laravel-rust-webflow = "0.1"
 ```
 
 ```rust
